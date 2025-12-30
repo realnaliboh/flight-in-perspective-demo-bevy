@@ -2,6 +2,8 @@
 
 A Bevy-based visual animation that creates a perspective flight effect using animated lines.
 
+![alt text](animation_screenshot.png)
+
 ## What it does
 
 Spawns 1,600 colored lines that rotate and move upward from the bottom of the screen, creating a tunnel-like perspective effect as if flying through space.
