@@ -2,6 +2,8 @@
 
 A Bevy-based visual animation that creates a perspective flight effect using animated lines.
 
+Screenshot:
+
 ![alt text](animation_screenshot.png)
 
 ## What it does
